@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="TeamSpeak 2026 logo" width="96"></p>
 <h1 align="center">TeamSpeak 2026</h1>
 <p align="center">Channel-based voice chat for Windows with permissions, low-latency Opus audio and a server you can host yourself</p>
+<p align="center"><b>TeamSpeak 2026 3.6.2 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-3.6.2-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_teamspeak-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -19,39 +22,37 @@ Around the audio: whispers let a user talk to a specific group or list without s
 
 ## Screenshots
 
-![TeamSpeak client window with the server tree and channel list open](screenshots/teamspeak_2026_client.png)
+![TeamSpeak client window with the server tree and channel list open](screenshots/teamspeak-2026-1.png)
 
-![TeamSpeak voice call view with participants and audio controls](screenshots/teamspeak_2026_voice.png)
+![TeamSpeak voice call view with participants and audio controls](screenshots/teamspeak-2026-2.png)
 
 <p align="center">
   <a href="https://software-expert.cc/download_teamspeak-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Channel tree:** Servers are organised into nested channels, each with its own description, password, talk power, codec settings, max users and join/delete permissions.
-
 - **Permission system:** Server groups and channel groups grant or deny individual rights such as moving users, editing channels, kicking or banning, and permission levels set who outranks whom.
-
 - **Low-latency Opus audio:** Voice uses Opus with adjustable quality and bands, directional audio, automatic volume control, echo cancellation and push-to-talk or voice activation.
-
 - **Whispers:** A whisper target is a server group, channel group or a custom list, so a coordinator can speak to specific people across channels without moving them.
-
 - **Identity and security:** A user identity is an RSA key pair stored on the machine; adding a security level makes the key stronger, and a privacy level hides which server or channel a user is in.
-
 - **File transfer:** Files can be shared inside channels or sent directly to a user, with quotas managed by the server owner.
-
 - **Self-hosted server:** The server is free to download for Windows, Linux, macOS and FreeBSD in 64-bit and 32-bit builds, version 3.13.9; up to 32 slots run on the free licence, more with a paid key.
-
 - **Plugins and SDK:** The client plugin SDK (API 26) and the C/C++ SDK 3.5.2, Unity and Unreal plugins cover bots, overlays and game integrations, and myTeamSpeak syncs contacts and bookmarks.
-
 - **Notifications and hotkeys:** Global hotkeys, per-user sound notifications, a sound pack editor, channel commanders and a status bar tray menu are part of the standard client.
-
 - **Mobile apps:** Android and iOS clients connect to the same servers with the same channel lists, and the TeamSpeak 6 beta shares the account and server ecosystem.
-
 - **TeamSpeak 6 beta:** Version 6.0.0-beta5.3 is the rebuilt client in open beta for Windows, macOS and Linux, with the new interface shown in the vendor's screenshots.
 
-## How it works
+## What's new in 3.6.2
+
+- **Channel tree**
+- **Permission system**
+- **Low-latency Opus audio**
+- **Whispers**
+
+## How to install
 
 1. Press the download button on this page and save the TeamSpeak Windows client from the landing page; pick the 64-bit 3.6.2 build for Windows 10 or 11.
 2. Run the installer and finish the wizard; the client starts with no account needed, since a TeamSpeak identity is created locally as a key pair.
@@ -131,6 +132,14 @@ Yes. The client plugin SDK, the C/C++ SDK 3.5.2 and the Unity and Unreal package
 
 </details>
 
+<details>
+<summary>Where can I download TeamSpeak 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the TeamSpeak 2026 3.6.2 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: teamspeak 2026 free download, teamspeak 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -138,6 +147,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_teamspeak-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
