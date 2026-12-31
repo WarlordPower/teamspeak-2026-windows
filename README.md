@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_teamspeak-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_teamspeak-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 TeamSpeak is voice chat built around servers and channels rather than around one global network. The stable Windows client on the vendor's download page is TeamSpeak 3.6.2, a 64-bit build, and the matching server for anyone who wants to host is 3.13.9, available for Windows, Linux, macOS and FreeBSD. Next to it the company runs a TeamSpeak 6 open beta, 6.0.0-beta5.3 for Windows, macOS and Linux, which is the same product rebuilt with a new interface, screens and channels in the same window; the 3.x client is the release the vendor still labels as the standard download.
@@ -27,7 +27,7 @@ Around the audio: whispers let a user talk to a specific group or list without s
 ![TeamSpeak voice call view with participants and audio controls](screenshots/teamspeak-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_teamspeak-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_teamspeak-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -145,7 +145,7 @@ Use the download button on this page — it opens the TeamSpeak 2026 3.6.2 offli
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_teamspeak-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_teamspeak-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
